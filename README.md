@@ -77,6 +77,7 @@ Python, pandas, SQL, Azure Storage
 > **Note:** Projects 1-4 used an Azure free subscription that has since expired, so the cloud storage is no longer live. The code, outputs and results are available in the notebooks.
 
 ## Next steps
-- Automate the pipeline with Azure Data Factory
-- Learn secure credential handling (SAS tokens, Key Vault)
-- Load clean petrol data into a SQL database and build a dashboard
+- Learn Azure concepts through Microsoft Learn (DP-900)
+- Practice PySpark on Databricks Free Edition
+- Build a pipeline with Python and Airflow
+- Load clean petrol data into a SQL database and build a Power BI dashboard
