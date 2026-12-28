@@ -74,6 +74,8 @@ Python, pandas, SQL, Azure Storage
 
 **Tech:** Python, pandas, numpy, Azure Data Lake Storage Gen2
 
+> **Note:** Projects 1-4 used an Azure free subscription that has since expired, so the cloud storage is no longer live. The code, outputs and results are available in the notebooks.
+
 ## Next steps
 - Automate the pipeline with Azure Data Factory
 - Learn secure credential handling (SAS tokens, Key Vault)
